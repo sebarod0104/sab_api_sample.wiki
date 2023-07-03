@@ -21,3 +21,31 @@ You can use the balance API to check balance in credit card.
 
 Get operation is possible only for this request.
 Endpoint: `{{baseUrl}}/v1/balance`
+
+Responses will return standard codes.
+Response Code: `200 OK`
+
+**Response**:
+```json
+{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "eur",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "eur",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}```
