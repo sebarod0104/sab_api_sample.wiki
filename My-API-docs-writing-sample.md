@@ -25,7 +25,7 @@ Endpoint: `{{baseUrl}}/v1/balance`
 Responses will return standard codes.
 Response Code: `200 OK`
 
-**Response**:
+### Response:
 ```json
 {
     "object": "balance",
@@ -50,3 +50,6 @@ Response Code: `200 OK`
     ]
 }
 ```
+
+#### Parameters:
+`parameter1`: This is where and how you can use parameter with example.
