@@ -16,3 +16,8 @@ Stripe API supports following authorization:
 * Requests u can use
 * Response u get
 
+### Balance
+You can use the balance API to check balance in credit card.
+
+Get operation is possible only for this request.
+Endpoint: `{{baseUrl}}/v1/balance`
